@@ -1,3 +1,4 @@
+**var theFunction = new anl.AOP.Efunction**  
 Efunction用于创建一个无参的带事件函数
 
 ## 属性:
