@@ -1,5 +1,5 @@
 **var theFunction = new anl.AOP.Ofunction**  
-Ofunction用于创建包含一个参数的带事件函数(**建议使用一个对象来传入多个数据**)
+Ofunction用于创建包含一个参数的带事件函数**(建议使用一个对象来传入多个数据)**
 
 ## 属性:
 
